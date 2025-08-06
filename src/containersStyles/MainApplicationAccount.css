@@ -1,0 +1,45 @@
+.posiadacze-rachunkow {
+  padding: 10px 0;
+  grid-column: 2/11;
+}
+
+.posiadacze-rachunkow-fields {
+  padding: 10px;
+  border: 1px solid #d3d1d1;
+  border-radius: 8px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: start;
+  gap: 20px;
+}
+
+.rachunki {
+  padding: 10px 0;
+  grid-column: 12/18;
+}
+
+.rachunki-fields {
+  padding: 10px;
+  border: 1px solid #d3d1d1;
+  border-radius: 8px;
+  display: grid;
+  justify-items: center;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.informacje-o-kontrakcie {
+  padding-top: 10px;
+  padding-bottom: 75px;
+  grid-column: 2/11;
+}
+
+.informacje-o-kontrakcie-fields {
+  padding: 10px;
+  border: 1px solid #d3d1d1;
+  border-radius: 8px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: start;
+  gap: 20px;
+}

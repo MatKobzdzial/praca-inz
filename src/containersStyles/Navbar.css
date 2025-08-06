@@ -1,0 +1,9 @@
+.navbar {
+  padding: 5px 10px;
+  display: flex;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  justify-content: space-between;
+  background-color: #f6f6f6;
+  border-bottom: 1px solid #655e5e;
+}

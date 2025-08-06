@@ -1,0 +1,38 @@
+.dane-sadu {
+  padding: 10px 0;
+  grid-column: 2/11;
+}
+.dane-sadu-fields {
+  padding: 10px;
+  border: 1px solid #d3d1d1;
+  border-radius: 8px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: start;
+  gap: 20px;
+}
+.rozliczenie-wyroku {
+  padding: 10px 0;
+  grid-column: 13/18;
+}
+.rozliczenie-wyroku-fields {
+  padding: 10px;
+  border: 1px solid #d3d1d1;
+  border-radius: 8px;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 20px;
+}
+.dane-wyroku {
+  padding-top: 10px;
+  padding-bottom: 150px;
+  grid-column: 2/11;
+}
+.dane-wyroku-fields {
+  padding: 10px;
+  border: 1px solid #d3d1d1;
+  border-radius: 8px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}

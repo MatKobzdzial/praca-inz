@@ -1,0 +1,27 @@
+.button {
+  padding: 8px 16px;
+  border-radius: 4px;
+  min-width: 120px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+/* variants */
+.button-blue-primary {
+  background-color: #4488b2;
+  color: #f6f6f6;
+}
+
+.button-blue-secondary {
+  background-color: #d6e5ef;
+  border: 1px solid #4488b2;
+  color: #4488b2;
+}
+
+.button-red-secondary {
+  background-color: #ddaaaa;
+  border: 1px solid #c86666;
+  color: #f6f6f6;
+}

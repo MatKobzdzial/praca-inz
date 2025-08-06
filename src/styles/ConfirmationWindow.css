@@ -1,0 +1,28 @@
+.confirm-box {
+  width: 600px;
+  border: 1px solid #4a90c2;
+  border-radius: 10px;
+  padding-bottom: 8px;
+  overflow: hidden;
+  background-color: #f9f9f9;
+}
+
+.confirm-header {
+  background-color: #4a90c2;
+  color: #f9f9f9;
+  padding: 5px 8px;
+  font-size: 18px;
+  border-bottom: 1px solid #4a90c2;
+}
+
+.confirm-body {
+  padding: 5px 8px;
+  font-size: 18px;
+  color: #655e5e;
+}
+
+.confirm-buttons {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+}

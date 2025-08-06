@@ -1,0 +1,18 @@
+.checkbox {
+  accent-color: #4488b2;
+  appearance: none;
+  height: 24px;
+  width: 24px;
+  border-radius: 6px;
+  border: 1px solid #6a6969;
+  cursor: pointer;
+}
+
+.checkbox:checked {
+  background-image: url(../assets/tick.svg);
+  background-repeat: no-repeat;
+  background-size: 18px 18px;
+  background-position: center;
+  background-color: #4488b2;
+  border: 1px solid #4488b2;
+}

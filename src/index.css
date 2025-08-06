@@ -1,13 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;600;700&display=swap");
+
 body {
+  font-family: "Lato", sans-serif;
+}
+/* ==== RESET START ==== */
+
+/* Usunięcie marginesów i paddingów */
+* {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Ustawienie domyślnej wysokości i szerokości 100% */
+html,
+body {
+  height: 100%;
+  width: 100%;
+  /* font-family: sans-serif; */
+  line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* Usunięcie stylów list */
+ul,
+ol {
+  list-style: none;
 }
+
+/* Usunięcie domyślnych stylów linków */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Usunięcie ramek i podświetleń formularzy */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  border: none;
+  outline: none;
+  background: none;
+}
+
+/* Usunięcie domyślnego stylu przycisków */
+button {
+  cursor: pointer;
+  background-color: transparent;
+}
+
+/* Usunięcie stylów nagłówków */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: normal;
+}
+
+/* Obrazki bez marginesów i zgodne z box-sizing */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ==== RESET END ==== */

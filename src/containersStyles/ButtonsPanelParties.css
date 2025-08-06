@@ -1,0 +1,29 @@
+.anuluj {
+  grid-column: 1/3;
+  display: grid;
+  align-content: stretch;
+}
+
+.zamknij {
+  grid-column: 3/5;
+  display: grid;
+  align-content: stretch;
+}
+
+.zapisz {
+  grid-column: 5/8;
+  display: grid;
+  align-content: stretch;
+}
+
+.powrot {
+  grid-column: 8/12;
+  display: grid;
+  align-content: stretch;
+}
+
+.uzupelnij-dane-stron-sporu {
+  grid-column: 14/18;
+  display: grid;
+  align-content: stretch;
+}

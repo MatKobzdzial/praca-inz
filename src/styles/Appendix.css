@@ -1,0 +1,38 @@
+.appendix-text {
+  max-width: 160px;
+  color: #655e5e;
+  font-size: 14px;
+  text-align: center;
+}
+
+.appendix-inner-div {
+  border-radius: 8px;
+  padding: 10px 0;
+  min-width: 300px;
+  background-color: #f6f6f6;
+  border: 1px solid #d3d1d1;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  align-items: center;
+}
+
+.appendix-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.appendix-name {
+  color: #655e5e;
+  font-size: 14px;
+}
+
+.appendix-icon {
+  background-image: url(../assets/document.svg);
+  background-repeat: no-repeat;
+  width: 18px;
+  height: 18px;
+  background-size: 18px 18px;
+  background-position: center;
+}

@@ -1,0 +1,51 @@
+.main-application-conatiner {
+  grid-column: 2/18;
+}
+
+.dane-podstawowe {
+  grid-column: 2/12;
+}
+
+.zalaczniki {
+  grid-column: 12/18;
+}
+
+.dane-podstawowe-fields {
+  padding: 10px;
+  border: 1px solid #d3d1d1;
+  border-radius: 8px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: start;
+  gap: 20px;
+}
+
+.potracenia {
+  grid-column: 2/18;
+}
+
+.side-panel {
+  grid-column: 18;
+  grid-row: 1/6;
+}
+
+.potracenia-fields {
+  padding: 10px;
+  border: 1px solid #d3d1d1;
+  border-radius: 8px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.zalaczniki-fields {
+  padding: 10px;
+  border: 1px solid #d3d1d1;
+  border-radius: 8px;
+}
+
+.hr {
+  grid-column: 1/-1;
+  border-bottom: 1px solid #d3d1d1;
+  background-color: #d3d1d1;
+}

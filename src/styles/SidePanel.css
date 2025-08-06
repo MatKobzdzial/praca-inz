@@ -1,0 +1,17 @@
+.side-panel-icon {
+  background-image: url(../assets/double-arrow-left.svg);
+  width: 24px;
+  height: 24px;
+  margin-bottom: 30px;
+  background-repeat: no-repeat;
+  background-size: 24px 24px;
+}
+
+.side-panel {
+  background-color: #f6f6f6;
+  margin-right: -10px;
+  border-bottom-right-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+}
